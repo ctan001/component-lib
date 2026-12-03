@@ -1,0 +1,71 @@
+   0.00 start link True
+   0.00 connect started
+   0.30 hello sent -> up
+  20.91 PHY link -> False
+  25.31 RX TIMEOUT (no ack for 5 s) -> close
+  26.31 connect started
+  26.61 hello err [Errno 11] EAGAIN
+  27.61 connect started
+  27.91 hello err [Errno 11] EAGAIN
+  28.91 connect started
+  29.21 hello err [Errno 11] EAGAIN
+  30.21 connect started
+  30.51 hello err [Errno 11] EAGAIN
+  31.51 connect started
+  31.81 hello err [Errno 11] EAGAIN
+  32.81 connect started
+  33.11 hello err [Errno 11] EAGAIN
+  34.11 connect started
+  34.41 hello err [Errno 11] EAGAIN
+  35.41 connect started
+  35.71 hello err [Errno 11] EAGAIN
+  36.72 connect started
+  37.02 hello err [Errno 11] EAGAIN
+  38.02 connect started
+  38.32 hello err [Errno 11] EAGAIN
+  39.32 connect started
+  39.62 hello err [Errno 11] EAGAIN
+  40.62 connect started
+  40.92 hello err [Errno 11] EAGAIN
+  41.92 connect started
+  42.22 hello err [Errno 11] EAGAIN
+  43.22 connect started
+  43.52 hello err [Errno 11] EAGAIN
+  44.52 connect started
+  44.82 hello err [Errno 11] EAGAIN
+  45.82 connect started
+  46.12 hello err [Errno 11] EAGAIN
+  47.12 connect started
+  47.42 hello err [Errno 11] EAGAIN
+  48.42 connect started
+  48.72 hello err [Errno 11] EAGAIN
+  49.72 connect started
+  50.03 hello err [Errno 11] EAGAIN
+  51.03 connect started
+  51.33 hello err [Errno 11] EAGAIN
+  52.33 connect started
+  52.63 hello err [Errno 11] EAGAIN
+  53.63 connect started
+  53.93 hello err [Errno 11] EAGAIN
+  54.93 connect started
+  55.23 hello err [Errno 11] EAGAIN
+  56.23 connect started
+  56.53 hello err [Errno 11] EAGAIN
+  57.53 connect started
+  57.83 hello err [Errno 11] EAGAIN
+  58.83 connect started
+  59.13 hello err [Errno 11] EAGAIN
+  60.13 connect started
+  60.43 hello err [Errno 11] EAGAIN
+  61.43 connect started
+  61.73 hello err [Errno 11] EAGAIN
+  62.74 connect started
+  63.04 hello err [Errno 11] EAGAIN
+  64.04 connect started
+  64.34 hello err [Errno 11] EAGAIN
+  65.34 connect started
+  65.64 hello err [Errno 11] EAGAIN
+  66.15 PHY link -> True
+  66.64 connect started
+  66.94 hello sent -> up
+ 300.00 done worst_loop_gap_ms 7

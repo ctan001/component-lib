@@ -18,5 +18,6 @@
 | `display/lcd` | LCD 液晶顯示 |
 | `display/oled` | OLED 有機電激發光顯示 |
 | `module/rtc` | 實時時鐘 |
+| `module/ethernet` | 乙太網路模組（如 Pico LAN Module：RP2040 + W5500） |
 | `module/rfid` | RFID 讀卡器 |
 | `ic/greenpak` | Renesas GreenPAK 可規劃混合訊號IC（GUI配置NVM，非傳統driver驅動元件） |

@@ -26,6 +26,7 @@ CATEGORY_ORDER = [
     "display/matrix",
     "display/oled",
     "input",
+    "module/ethernet",
     "module/rfid",
     "module/rtc",
     "sensor/1wire",

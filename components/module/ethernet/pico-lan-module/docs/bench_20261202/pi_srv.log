@@ -1,0 +1,6 @@
+   4.81 accepted ('192.168.1.64', 62532)
+  32.04 NO DATA from client for >5 s
+  71.68 accepted ('192.168.1.64', 62564)
+  95.75 conn err [Errno 104] Connection reset by peer
+ 310.98 NO DATA from client for >5 s
+ 320.59 server done

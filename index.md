@@ -1,7 +1,7 @@
 # component-lib 元件索引
 
-> 更新時間：2026-11-28
-> 元件總數：61
+> 更新時間：2026-12-03
+> 元件總數：62
 
 | 元件 | 中文名 | 類別 | 介面 | MicroPython Driver | 驗證狀態 |
 |:--|:--|:--|:--|:--|:--|
@@ -27,6 +27,7 @@
 | [ir-receiver](components/input/ir-receiver/) | 红外遥控接收器 | input | GPIO | ✅ | ✅ |
 | [joystick](components/input/joystick/) | 遥感模块 | input | ADC, GPIO | ✅ | ⏳ |
 | [rotary-encoder](components/input/rotary-encoder/) | 旋转编码器 | input | GPIO | ✅ | ⏳ |
+| [pico-lan-module](components/module/ethernet/pico-lan-module/) | Pico LAN Module（RP2040 + W5500 乙太網路） | module/ethernet | SPI, GPIO | ✅ | ✅ |
 | [mfrc522](components/module/rfid/mfrc522/) | RFID刷卡模块 | module/rfid | SPI | ✅ | ⏳ |
 | [ds1307](components/module/rtc/ds1307/) | 实时时钟DS1307 | module/rtc | I2C | ✅ | ⏳ |
 | [ds18b20](components/sensor/1wire/ds18b20/) | DS18B20温度传感器 | sensor/1wire | 1-Wire | ✅ | ⏳ |

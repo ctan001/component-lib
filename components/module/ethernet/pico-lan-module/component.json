@@ -1,0 +1,42 @@
+{
+  "name": "pico-lan-module",
+  "name_zh": "Pico LAN Module（RP2040 + W5500 乙太網路）",
+  "manufacturer": "Apex（自製，KiCad 專案 pico-lan-industrial；晶片 WIZnet W5500）",
+  "part_number": "W5500 (WIZnet) on RP2040; reference design W5500-EVB-Pico",
+  "category": "module/ethernet",
+  "description": "RP2040 + W5500 + RJ45 的 10/100M 乙太網路模組；MicroPython 以官方 W5500_EVB_PICO 韌體的 network.WIZNET5K 驅動，TCP/IP 由 lwIP 處理（W5500 為 MACRAW 模式）",
+  "interface": ["SPI", "GPIO"],
+  "voltage": {"min": 3.3, "max": 3.3, "unit": "V", "note": "W5500 為 3.3 V 供電；詳見 datasheet 與 KiCad 專案"},
+  "pins": [
+    {"name": "SCK", "function": "SPI0 SCK = GP18", "direction": "output"},
+    {"name": "MOSI", "function": "SPI0 MOSI = GP19", "direction": "output"},
+    {"name": "MISO", "function": "SPI0 MISO = GP16", "direction": "input"},
+    {"name": "CS", "function": "W5500 SCSn = GP17", "direction": "output"},
+    {"name": "RST", "function": "W5500 RSTn = GP20（低電平至少 0.5 ms）", "direction": "output"},
+    {"name": "INT", "function": "W5500 INTn = GP21（MicroPython 驅動未使用）", "direction": "input"}
+  ],
+  "logic": "protocol",
+  "datasheet": {
+    "filename": "datasheet/W5500_ds_v110e.pdf",
+    "source": "manufacturer",
+    "url": null,
+    "downloaded": true
+  },
+  "firmware": {
+    "micropython": "firmware/W5500_EVB_PICO-20260824-v1.29.0.uf2",
+    "note": "通用 RPI_PICO 韌體沒有 Ethernet，必須用此 W5500_EVB_PICO 版本；來源 micropython.org/download/W5500_EVB_PICO"
+  },
+  "drivers": {
+    "micropython": "drivers/micropython/pico_lan.py",
+    "circuitpython": null,
+    "arduino": null
+  },
+  "verification": {
+    "status": "verified",
+    "platform": "micropython-pico (W5500_EVB_PICO v1.29.0)",
+    "date": "2026-12-03",
+    "notes": "硬體實測 2026-12-02：pico-test/test_pico_lan.py ALL PASS（VERSIONR=0x04、靜態 IP、link、server 不在時迴圈不阻塞）；TcpClient 對 Pi server 端對端 15 s：0.3 s 連上、15 送 14 ack、最長迴圈 6 ms；拔線／重連以 bench 腳本實測（docs/bench_20261202）。Rev0.02：Codex 兩輪 review、mock 22 項 PASS、overnight 17.3 h 零重連零例外 heap 不變（docs/soak_20261202/SUMMARY.md），Jerry 2026-12-03 確認 verified。未在板上測：重複重連（hello 300 ms 假設只驗開機一次）與拔線恢復"
+  },
+  "added": "2026-12-02",
+  "updated": "2026-12-02"
+}
